@@ -1,0 +1,18 @@
+# Ignorar node_modules
+node_modules/
+
+# Ignorar archivos de log
+*.log
+
+# Ignorar archivos de configuración del editor de código
+.vscode/
+.idea/
+
+# Ignorar archivos ocultos en macOS
+.DS_Store
+
+# Ignorar archivos temporales o de compilación
+npm-debug.log
+yarn-error.log
+*.tgz
+*.zip
